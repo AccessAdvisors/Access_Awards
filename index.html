@@ -86,6 +86,20 @@ header .container {
   border-radius: 0.5rem;
 }
 
+    .about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.about-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
     h1 {
       max-width: 800px;
       margin: 0 0 1.5rem;
@@ -265,7 +279,10 @@ header .container {
     grid-template-columns: 1fr; 
     }
       
-    .judging-layout {
+   .about-layout {
+  grid-template-columns: 1fr;
+}
+      .judging-layout {
   grid-template-columns: 1fr;
 }
 
@@ -326,22 +343,32 @@ header .container {
     </div>
   </section>
 
- <section class="light" id="about">
+<section class="light" id="about">
   <div class="container">
 
-    <h2>About the Access Awards</h2>
+    <div class="about-layout">
 
-    <p>
-      The Access Awards are a national celebration of organisations,
-      businesses and initiatives helping make Aotearoa New Zealand
-      more accessible and inclusive.
-    </p>
+      <div class="about-intro">
+        <h2>About the Access Awards</h2>
 
-    <p>
-      The Awards recognise practical accessibility improvements that
-      remove barriers and make a meaningful difference in disabled
-      people's everyday lives.
-    </p>
+        <p>
+          The Access Awards are a national celebration of organisations,
+          businesses and initiatives helping make Aotearoa New Zealand
+          more accessible and inclusive.
+        </p>
+
+        <p>
+          The Awards recognise practical accessibility improvements that
+          remove barriers and make a meaningful difference in disabled
+          people's everyday lives.
+        </p>
+      </div>
+
+      <img src="Access Matters Co-Chairs presenting at the Accessibility Futures Summit- 6.jpeg"
+           alt="Access Matters co-chairs presenting at the Accessibility Futures Summit"
+           class="about-image">
+
+    </div>
 
     <h3>Our purpose</h3>
     <p>Accessibility progress happens in many ways. It can be an
@@ -410,10 +437,6 @@ header .container {
     including through work on accessibility legislation and digital accessibility requirements. 
     Bringing the Awards back creates an opportunity to build on their original purpose while 
     recognising the practical accessibility improvements organisations are making today.</p>
-
-<img src="Access Matters Co-Chairs presenting at the Accessibility Futures Summit- 6.jpeg"
-     alt="Access Matters co-chairs presenting at the Accessibility Futures Summit"
-     class="section-image">
 
   </div>
 </section>
