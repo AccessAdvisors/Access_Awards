@@ -188,6 +188,54 @@ header .container {
       border-top: 4px solid var(--gold);
     }
 
+    .partners-intro {
+  max-width: 800px;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.partner {
+  display: flex;
+  flex-direction: column;
+}
+
+.partner a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 180px;
+  margin-bottom: 1.5rem;
+}
+
+.partner a:focus-visible {
+  outline: 4px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.partner img {
+  display: block;
+  max-width: 100%;
+  max-height: 150px;
+  width: auto;
+  height: auto;
+}
+
+.partner h3 {
+  color: var(--navy);
+  margin-top: 0;
+}
+
+.partners-closing {
+  max-width: 800px;
+  margin-top: 3rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
     @media (max-width: 700px) {
     header .container {
       flex-direction: column;
@@ -200,9 +248,14 @@ header .container {
     .judging-layout {
   grid-template-columns: 1fr;
 }
-      .three-column {
-        grid-template-columns: 1fr;
-      }
+
+.partners-grid {
+  grid-template-columns: 1fr;
+}
+
+.three-column {
+  grid-template-columns: 1fr;
+}
 
     .hero {
         padding: 3rem 0;
@@ -342,6 +395,85 @@ header .container {
       </p>
     </div>
   </section>
+
+<section id="partners">
+  <div class="container">
+
+    <h2>Our partners</h2>
+
+    <p class="partners-intro">
+      Accessibility is not something any one organisation can achieve alone.
+      Removing barriers in workplaces, services, technology and communities
+      takes practical expertise, a strong public voice and the leadership and
+      lived experience of disabled people.
+    </p>
+
+    <p class="partners-intro">
+      The Access Awards are organised by three partners who share one goal:
+      to recognise accessibility leadership and encourage more organisations
+      to act.
+    </p>
+
+    <div class="partners-grid">
+
+      <div class="partner">
+        <a href="https://accessadvisors.nz/">
+          <img src="Access-Advisors-tagline-stacked-darkgreycolour.jpg"
+               alt="Access Advisors">
+        </a>
+
+        <h3>Access Advisors</h3>
+
+        <p>
+          A specialist accessibility consultancy bringing practical expertise
+          in accessible design, digital accessibility, research and advisory
+          services. Access Advisors brings a business perspective and experience
+          helping organisations put accessibility into practice.
+        </p>
+      </div>
+
+      <div class="partner">
+        <a href="https://accessmatters.org.nz/">
+          <img src="AMA-Wide-White_BG.png"
+               alt="Access Matters Aotearoa">
+        </a>
+
+        <h3>Access Matters Aotearoa</h3>
+
+        <p>
+          A charitable trust advancing accessibility through advocacy, policy
+          development, public engagement and systemic change. Access Matters
+          Aotearoa brings a strong public voice and charitable purpose to the
+          Awards.
+        </p>
+      </div>
+
+      <div class="partner">
+        <a href="https://disabilityconnect.org.nz/">
+          <img src="logo-disabilityconnect.svg"
+               alt="Disability Connect">
+        </a>
+
+        <h3>Disability Connect</h3>
+
+        <p>
+          A disability information and advisory service supporting disabled
+          people and their families. Disability Connect brings strong connections
+          with disabled people and communities, helping ensure participation
+          and co-design shape the Awards.
+        </p>
+      </div>
+
+    </div>
+
+    <p class="partners-closing">
+      Together, we bring practical expertise, charitable purpose and disabled
+      people's leadership to a shared goal: an Aotearoa New Zealand where
+      accessibility is an expected part of everyday life.
+    </p>
+
+  </div>
+</section>
 
 </main>
 
