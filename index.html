@@ -1,26 +1,256 @@
 <!DOCTYPE html>
 <html lang="en-NZ">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Access Awards Aotearoa</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Access Awards</title>
+
+  <style>
+    :root {
+      --navy: #062B60;
+      --gold: #F5AA00;
+      --white: #FFFFFF;
+      --light: #F5F7FA;
+      --text: #202124;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--navy);
+    }
+
+    a:focus-visible {
+      outline: 4px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    header {
+      padding: 1.5rem;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 2rem));
+      margin: 0 auto;
+    }
+
+    .site-name {
+      color: var(--navy);
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      list-style: none;
+      margin: 1rem 0 0;
+      padding: 0;
+    }
+
+    nav a {
+      font-weight: 600;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.25rem;
+    }
+
+    .hero {
+      padding: 5rem 0;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0 0 1.5rem;
+      color: var(--navy);
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.05;
+    }
+
+    .intro {
+      max-width: 760px;
+      font-size: 1.3rem;
+    }
+
+    .date {
+      margin-top: 2rem;
+      color: var(--navy);
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    .light {
+      background: var(--light);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--navy);
+      font-size: 2rem;
+    }
+
+    .three-column {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .three-column h3 {
+      color: var(--navy);
+    }
+
+    .questions {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .questions h2 {
+      color: var(--white);
+    }
+
+    .questions ol {
+      margin: 2rem 0 0;
+      padding-left: 1.5rem;
+      font-size: 1.5rem;
+    }
+
+    .questions li {
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      padding: 2rem 0;
+      border-top: 4px solid var(--gold);
+    }
+
+    @media (max-width: 700px) {
+      .three-column {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 3rem 0;
+      }
+    }
+  </style>
 </head>
- 
+
 <body>
+
 <header>
-<h1>Access Awards Aotearoa</h1>
+  <div class="container">
+    <div class="site-name">Access Awards</div>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#nominations">Nominations</a></li>
+        <li><a href="#event">Event</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
- 
+
 <main>
-<h2>Welcome</h2>
-<p>
-Celebrating organisations making everyday life more accessible
-for disabled people across Aotearoa New Zealand.
-</p>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Celebrating accessibility that makes a difference</h1>
+
+      <p class="intro">
+        The Access Awards recognise practical changes that remove barriers
+        and make everyday life more accessible for disabled people across
+        Aotearoa New Zealand.
+      </p>
+
+      <p class="date">Coming May 2027</p>
+    </div>
+  </section>
+
+  <section class="light" id="about">
+    <div class="container">
+      <h2>What we're celebrating</h2>
+
+      <div class="three-column">
+        <div>
+          <h3>Practical change</h3>
+          <p>
+            Accessibility improvements that remove real barriers
+            in everyday life.
+          </p>
+        </div>
+
+        <div>
+          <h3>Disabled people shaping change</h3>
+          <p>
+            Work informed and shaped by the people who experience
+            accessibility barriers.
+          </p>
+        </div>
+
+        <div>
+          <h3>Meaningful impact</h3>
+          <p>
+            Changes that make a demonstrable difference to people's
+            access, participation and everyday experiences.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="questions" id="nominations">
+    <div class="container">
+      <h2>What we're looking for</h2>
+
+      <ol>
+        <li>What changed?</li>
+        <li>Who helped shape it?</li>
+        <li>What difference did it make?</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="event">
+    <div class="container">
+      <h2>Access Awards 2027</h2>
+
+      <p>
+        The Access Awards will be a national celebration of organisations,
+        businesses and initiatives helping make Aotearoa New Zealand more
+        accessible and inclusive.
+      </p>
+
+      <p>
+        More information about nominations and the May 2027 event
+        will be available soon.
+      </p>
+    </div>
+  </section>
+
 </main>
- 
+
 <footer>
-<p>Access Awards Aotearoa</p>
+  <div class="container">
+    <p>&copy; 2026 Access Awards</p>
+  </div>
 </footer>
+
 </body>
 </html>
