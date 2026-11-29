@@ -6,6 +6,9 @@
 
   <title>Access Awards</title>
 
+  <meta name="description"
+      content="The Access Awards celebrate practical accessibility improvements that remove barriers and make a difference in disabled people's everyday lives.">
+  
   <style>
     :root {
       --navy: #062B60;
@@ -31,11 +34,25 @@
       color: var(--navy);
     }
 
-    a:focus-visible {
-      outline: 4px solid var(--gold);
-      outline-offset: 4px;
-    }
+   a:focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--navy);
+}
+    .skip-link {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  color: var(--white);
+  background: var(--navy);
+  transform: translateY(-120%);
+}
 
+.skip-link:focus {
+  transform: translateY(0);
+}
     header {
       padding: 1.5rem;
       border-bottom: 4px solid var(--gold);
@@ -175,16 +192,6 @@ header .container {
       color: var(--white);
     }
 
-    .questions ol {
-      margin: 2rem 0 0;
-      padding-left: 1.5rem;
-      font-size: 1.5rem;
-    }
-
-    .questions li {
-      margin-bottom: 1rem;
-    }
-
     .judging-layout {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -267,19 +274,6 @@ header .container {
   margin-bottom: 1.5rem;
 }
 
-.partner a:focus-visible {
-  outline: 4px solid var(--gold);
-  outline-offset: 4px;
-}
-
-.partners-image {
-  display: block;
-  width: 100%;
-  max-width: 800px;
-  height: auto;
-  margin: 2.5rem 0 3rem;
-  border-radius: 0.5rem;
-}
 .partner img {
   display: block;
   max-width: 100%;
@@ -341,6 +335,8 @@ header .container {
 
 <body>
 
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  
 <header>
   <div class="container">
     <img src="Designer.png"
@@ -358,7 +354,7 @@ header .container {
   </div>
 </header>
 
-<main>
+<main id="main-content">
 
   <section class="hero">
     <div class="container hero-layout">
