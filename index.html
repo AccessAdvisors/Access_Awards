@@ -212,6 +212,32 @@ header .container {
   border-radius: 0.5rem;
 }
     
+.event-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.event-item {
+  margin-top: 1.75rem;
+}
+
+.event-item h3 {
+  color: var(--navy);
+  margin-bottom: 0.25rem;
+}
+
+.event-item h3 + p {
+  margin-top: 0;
+}
+
+.event-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
     footer {
       padding: 2rem 0;
       border-top: 4px solid var(--gold);
@@ -276,20 +302,24 @@ header .container {
       align-items: flex-start;
   }
     .hero-layout {
-    grid-template-columns: 1fr; 
-    }
-      
-   .about-layout {
   grid-template-columns: 1fr;
 }
-      .judging-layout {
+
+.about-layout {
+  grid-template-columns: 1fr;
+}
+
+.judging-layout {
+  grid-template-columns: 1fr;
+}
+
+.event-layout {
   grid-template-columns: 1fr;
 }
 
 .partners-grid {
   grid-template-columns: 1fr;
 }
-
 .three-column {
   grid-template-columns: 1fr;
 }
