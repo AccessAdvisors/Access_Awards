@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en-NZ">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Access Awards</title>
+  <title>Access Awards Aotearoa</title>
 
-  <meta name="description"
-      content="The Access Awards celebrate practical accessibility improvements that remove barriers and make a difference in disabled people's everyday lives.">
-  
+  <meta
+    name="description"
+    content="The Access Awards celebrate practical accessibility improvements that remove barriers and make a difference in disabled people's everyday lives."
+  >
+
   <style>
     :root {
       --navy: #062B60;
@@ -34,46 +37,51 @@
       color: var(--navy);
     }
 
-   a:focus-visible {
-  outline: 3px solid var(--white);
-  outline-offset: 3px;
-  box-shadow: 0 0 0 6px var(--navy);
-}
-    .skip-link {
-  position: absolute;
-  top: 0;
-  left: 1rem;
-  z-index: 100;
-  padding: 0.75rem 1rem;
-  color: var(--white);
-  background: var(--navy);
-  transform: translateY(-120%);
-}
+    a:focus-visible {
+      outline: 3px solid var(--white);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 6px var(--navy);
+    }
 
-.skip-link:focus {
-  transform: translateY(0);
-}
+    .skip-link {
+      position: absolute;
+      top: 0;
+      left: 1rem;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      color: var(--white);
+      background: var(--navy);
+      transform: translateY(-120%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
     header {
       padding: 1.5rem;
       border-bottom: 4px solid var(--gold);
     }
-header .container {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-}
+
+    header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
     .container {
       width: min(1100px, calc(100% - 2rem));
       margin: 0 auto;
     }
 
     .site-logo {
-  display: block;
-  width: 280px;
-  max-width: 100%;
-  height: auto;
-}
+      display: block;
+      width: 280px;
+      max-width: 100%;
+      height: auto;
+    }
+
     nav ul {
       display: flex;
       flex-wrap: wrap;
@@ -89,40 +97,32 @@ header .container {
       text-underline-offset: 0.25rem;
     }
 
-    .hero-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
-}
+    section {
+      padding: 4rem 0;
+    }
 
-.hero-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0.5rem;
-}
+    .light {
+      background: var(--light);
+    }
 
-    .about-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
-  margin-bottom: 3rem;
-}
-
-.about-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0.5rem;
-}
     h1 {
       max-width: 800px;
       margin: 0 0 1.5rem;
       color: var(--navy);
-     font-size: clamp(2.25rem, 5vw, 3.5rem);
+      font-size: clamp(2.25rem, 5vw, 3.5rem);
       line-height: 1.05;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--navy);
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    h3 {
+      color: var(--navy);
+      line-height: 1.3;
     }
 
     .intro {
@@ -137,18 +137,35 @@ header .container {
       font-weight: 700;
     }
 
-    section {
-      padding: 4rem 0;
+    .hero-layout,
+    .about-layout,
+    .judging-layout,
+    .event-layout,
+    .partners-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
     }
 
-    .light {
-      background: var(--light);
+    .hero-image,
+    .about-image,
+    .judging-image,
+    .event-image,
+    .partners-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0.5rem;
     }
 
-    h2 {
-      margin-top: 0;
-      color: var(--navy);
-      font-size: 2rem;
+    .about-layout {
+      margin-bottom: 3rem;
+    }
+
+    .content-block {
+      max-width: 800px;
+      margin-top: 3rem;
     }
 
     .three-column {
@@ -158,176 +175,132 @@ header .container {
     }
 
     .three-column h3 {
-      color: var(--navy);
+      margin-bottom: 0.25rem;
     }
 
- .outcomes-list {
-  max-width: 800px;
-  margin: 1rem 0 2.5rem;
-  padding-left: 1.5rem;
-}
+    .three-column h3 + p {
+      margin-top: 0;
+    }
 
-.outcomes-list li {
-  margin-bottom: 1rem;
-  padding-left: 0.25rem;
-}
-
-.outcomes-list strong {
-  color: var(--navy);
-}
- .section-image {
-  display: block;
-  width: 100%;
-  max-width: 800px;
-  height: auto;
-  margin-top: 2.5rem;
-  border-radius: 0.5rem;
-}
     .questions {
       background: var(--navy);
       color: var(--white);
     }
 
-    .questions h2 {
+    .questions h2,
+    .questions h3 {
       color: var(--white);
     }
 
-    .judging-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
-}
+    .questions ul {
+      padding-left: 1.5rem;
+    }
 
-.judging-content h3 {
-  color: var(--white);
-  margin-bottom: 0.25rem;
-}
+    .questions li {
+      margin-bottom: 0.75rem;
+    }
 
-.judging-item {
-  margin-top: 1.75rem;
-}
+    .judging-item {
+      margin-top: 2.5rem;
+    }
 
-.judging-item p {
-  margin-top: 0;
-}
+    .judging-item h3 {
+      margin-bottom: 0.25rem;
+    }
 
-.judging-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0.5rem;
-}
-    
-.event-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
-}
+    .judging-item h3 + p {
+      margin-top: 0;
+    }
 
-.event-item {
-  margin-top: 1.75rem;
-}
+    .event-item {
+      margin-top: 2.5rem;
+    }
 
-.event-item h3 {
-  color: var(--navy);
-  margin-bottom: 0.25rem;
-}
+    .event-item h3 {
+      margin-bottom: 0.25rem;
+    }
 
-.event-item h3 + p {
-  margin-top: 0;
-}
+    .event-item h3 + p {
+      margin-top: 0;
+    }
 
-.event-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0.5rem;
-}
+    .partners-intro {
+      max-width: 800px;
+    }
+
+    .partners-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .partner {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .partner h3 {
+      margin-top: 0;
+      margin-bottom: 0.25rem;
+    }
+
+    .partner h3 + p {
+      margin-top: 0;
+    }
+
+    .partner a {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      height: 180px;
+      margin-top: auto;
+      padding-top: 1.5rem;
+    }
+
+    .partner img {
+      display: block;
+      max-width: 100%;
+      max-height: 150px;
+      width: auto;
+      height: auto;
+    }
+
+    .partners-closing {
+      max-width: 800px;
+      margin-top: 3rem;
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+
     footer {
       padding: 2rem 0;
       border-top: 4px solid var(--gold);
     }
 
-    .partners-intro {
-  max-width: 800px;
-}
-
-.partners-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  margin-top: 3rem;
-}
-
-.partner {
-  display: flex;
-  flex-direction: column;
-}
-
-.partner a {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  height: 180px;
-  margin-bottom: 1.5rem;
-}
-
-.partner img {
-  display: block;
-  max-width: 100%;
-  max-height: 150px;
-  width: auto;
-  height: auto;
-}
-
-.partner h3 {
-  color: var(--navy);
-  margin-top: 0;
-  margin-bottom: 0.25rem;
-}
-
-.partner h3 + p {
-  margin-top: 0;
-}
-
-.partners-closing {
-  max-width: 800px;
-  margin-top: 3rem;
-  font-size: 1.15rem;
-  font-weight: 600;
-}
     @media (max-width: 700px) {
-    header .container {
-      flex-direction: column;
-      align-items: flex-start;
-  }
-    .hero-layout {
-  grid-template-columns: 1fr;
-}
+      header .container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
 
-.about-layout {
-  grid-template-columns: 1fr;
-}
+      .hero-layout,
+      .about-layout,
+      .judging-layout,
+      .event-layout,
+      .partners-layout,
+      .partners-grid,
+      .three-column {
+        grid-template-columns: 1fr;
+      }
 
-.judging-layout {
-  grid-template-columns: 1fr;
-}
-
-.event-layout {
-  grid-template-columns: 1fr;
-}
-
-.partners-grid {
-  grid-template-columns: 1fr;
-}
-.three-column {
-  grid-template-columns: 1fr;
-}
-
-    .hero {
+      .hero {
         padding: 3rem 0;
+      }
+
+      .partner a {
+        height: auto;
+        min-height: 120px;
       }
     }
   </style>
@@ -336,504 +309,512 @@ header .container {
 <body>
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  
-<header>
-  <div class="container">
-    <img src="Designer.png"
-     alt="Access Awards logo"
-     class="site-logo">
 
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#nominations">Nominations</a></li>
-        <li><a href="#event">Event</a></li>
-        <li><a href="#partners">Partners</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+  <header>
+    <div class="container">
 
-<main id="main-content">
+      <img
+        src="Designer.png"
+        alt="Access Awards"
+        class="site-logo"
+      >
 
-  <section class="hero">
-    <div class="container hero-layout">
-     <div class="hero-content">      
-      <h1>Celebrating accessibility that makes a difference</h1>
-
-      <p class="intro">
-        The Access Awards recognise practical changes that remove barriers
-        and make everyday life more accessible for disabled people across
-        Aotearoa New Zealand.
-      </p>
-
-      <p class="date">Coming May 2027</p>
-     </div>  
-   
-      <img src="Group on stage.jpg"
-     alt="Access Matters board members on stage at Parliament"
-     class="hero-image">
-   
-    </div>
-  </section>
-
-<section class="light" id="about">
-  <div class="container">
-
-    <div class="about-layout">
-
-      <div class="about-intro">
-        <h2>About the Access Awards</h2>
-
-        <p>
-      The Access Awards recognise and celebrate people and organisations
-      making meaningful improvements to accessibility across Aotearoa New Zealand.
-    </p>
-
-    <p>
-      The awards bring together disabled people, businesses, community
-      organisations, government and accessibility leaders to recognise
-      innovation, leadership and practical action towards a more accessible
-      and inclusive Aotearoa, where disabled people can participate fully
-      and equitably in everyday life.
-    </p>
-
-    <p>
-      From grassroots initiatives to major organisations, the awards
-      showcase the different ways accessibility can be improved across
-      digital technology, housing, banking and finance, utilities and retail.
-    </p>
-
-    <p>
-      Nominations are free and open to everyone, with winners selected
-      by an independent judging panel that includes disabled people.
-    </p>
-
-    <p>
-      By celebrating what is working and sharing examples of good practice,
-      the Access Awards aim to raise expectations, inspire others and
-      encourage lasting change.
-    </p>
-
-    <p>
-      Together, we can make accessibility the standard, not the exception.
-    </p>
-      </div>
-
-      <img src="Access Matters Co-Chairs presenting at the Accessibility Futures Summit- 6.jpeg"
-           alt="Access Matters co-chairs presenting at the Accessibility Futures Summit"
-           class="about-image">
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#nominations">Nominations</a></li>
+          <li><a href="#event">Event</a></li>
+          <li><a href="#partners">Partners</a></li>
+        </ul>
+      </nav>
 
     </div>
+  </header>
 
-    <h3>Our purpose</h3>
-    <p>Accessibility progress happens in many ways. It can be an
-      organisation taking an important first step, making sustained
-      improvements over time, or finding an innovative way to remove
-      a long-standing barrier.</p>
+  <main id="main-content">
 
-    <p>The Access Awards celebrate that progress and make it visible.
-      By sharing practical examples of accessibility in action, the
-      Awards aim to show what is possible and encourage more
-      organisations to act.</p>
+    <section class="hero">
+      <div class="container hero-layout">
 
-   <h3>What we want to achieve</h3>
+        <div class="hero-content">
+          <h1>Celebrating accessibility that makes a difference</h1>
 
-<ul class="outcomes-list">
-  <li>
-    <strong>Celebrate progress:</strong>
-    Recognise meaningful accessibility improvements and the
-    organisations making them happen.
-  </li>
+          <p class="intro">
+            The Access Awards recognise practical changes that remove barriers
+            and make everyday life more accessible for disabled people across
+            Aotearoa New Zealand.
+          </p>
 
-  <li>
-    <strong>Show what works:</strong>
-    Share practical examples that other organisations can learn
-    from and apply in their own workplaces, services, technology
-    and communities.
-  </li>
+          <p class="date">Coming May 2027</p>
+        </div>
 
-  <li>
-    <strong>Centre disabled people:</strong>
-    Ensure disabled people's experiences, participation and
-    leadership help shape how accessibility progress is recognised
-    and celebrated.
-  </li>
+        <img
+          src="Group on stage.jpg"
+          alt="Access Matters board members on stage at Parliament"
+          class="hero-image"
+        >
 
-  <li>
-    <strong>Encourage action:</strong>
-    Build wider awareness of the social and economic value of
-    accessibility and encourage more organisations to remove barriers.
-  </li>
-</ul>
-
-     
-    <h3>Our focus</h3>
-
-    <p>Aotearoa New Zealand has awards that recognise disability
-      leadership, diversity and inclusion. The Access Awards have a
-      specific focus on the practical changes organisations make to
-      improve accessibility.</p>
-
-    <p>The Awards recognise action across business, government and
-      community organisations, from accessible workplaces and services
-      to technology and the built environment.</p>
-
-    <p>The focus is on real progress: removing barriers, improving
-      participation and showing what good accessibility can look like
-      in everyday practice.</p>
-
-    <h3>The Award's Story</h3>
-    <p>The Access Awards build on the People’s Choice Awards, established
-      and run by Access Matters Aotearoa for several years to recognise 
-      organisations making a difference to accessibility in New Zealand.</p>
-
-<p>The People’s Choice Awards continued online during COVID, before taking a pause as priorities changed.</p>
-
-<p>Now the awards are returning with a new name, new partners and a broader focus. 
-  Access Matters Aotearoa, Access Advisors and Disability Connect are working together 
-  to build on that history and create the Access Awards Aotearoa.</p>
-
-<p>While the awards have evolved, the purpose remains firmly connected to where they began: 
-  recognising practical action that removes barriers and makes a meaningful difference in 
-  disabled people’s everyday lives.</p>
-
-  </div>
-</section>
-
-<section id="categories" class="section light-blue">
-  <div class="container">
-    <h2>Award categories</h2>
-
-    <p>
-      The Access Awards celebrate organisations, projects and initiatives 
-      making everyday life more accessible for disabled people across 
-      Aotearoa New Zealand.</p>
-
-    <p>Nominations will be invited across six award categories:</p>
-
-    <div class="three-column">
-      <div>
-        <h3>Digital and technology</h3>
-        <p>
-          Recognising accessible digital products, services and technology 
-          that improve access and participation.
-        </p>
       </div>
+    </section>
 
-      <div>
-        <h3>Housing</h3>
-        <p>
-          Recognising accessible housing, accommodation and developments 
-          that support disabled people to live well.
-        </p>
-      </div>
+    <section class="light" id="about">
+      <div class="container">
 
-      <div>
-        <h3>Banking and finance</h3>
-        <p>
-          Recognising accessible financial products and services that enable 
-          disabled people to manage their money independently.
-        </p>
-      </div>
+        <div class="about-layout">
 
-      <div>
-        <h3>Retail</h3>
-        <p>
-          Recognising accessible shopping experiences, whether online, 
-          in person or across both.
-        </p>
-      </div>
+          <div class="about-intro">
+            <h2>About the Access Awards</h2>
 
-      <div>
-        <h3>Utilities</h3>
-        <p>
-          Recognising accessible essential services, including power, water, 
-          telecommunications and other services people rely on.
-        </p>
-      </div>
+            <p>
+              The Access Awards recognise and celebrate people and organisations
+              making meaningful improvements to accessibility across Aotearoa
+              New Zealand.
+            </p>
 
-      <div>
-        <h3>Initiative of the Year: People’s Choice</h3>
-        <p>
-          Recognising an outstanding accessibility initiative selected through 
-          a public vote.
-        </p>
+            <p>
+              The awards bring together disabled people, businesses, community
+              organisations, government and accessibility leaders to recognise
+              innovation, leadership and practical action towards a more
+              accessible and inclusive Aotearoa, where disabled people can
+              participate fully and equitably in everyday life.
+            </p>
+
+            <p>
+              From grassroots initiatives to major organisations, the awards
+              showcase the different ways accessibility can be improved across
+              digital technology, housing, banking and finance, utilities and
+              retail.
+            </p>
+
+            <p>
+              Nominations are free and open to everyone, with winners selected
+              by an independent judging panel that includes disabled people.
+            </p>
+
+            <p>
+              By celebrating what is working and sharing examples of good
+              practice, the Access Awards aim to raise expectations, inspire
+              others and encourage lasting change.
+            </p>
+
+            <p>
+              Together, we can make accessibility the standard, not the
+              exception.
+            </p>
+          </div>
+
+          <img
+            src="Access Matters Co-Chairs presenting at the Accessibility Futures Summit- 6.jpeg"
+            alt="Access Matters co-chairs presenting at the Accessibility Futures Summit"
+            class="about-image"
+          >
+
+        </div>
+
+        <div class="content-block">
+          <h3>Our purpose</h3>
+
+          <p>
+            Accessibility progress happens in many ways. It can be an
+            organisation taking an important first step, making sustained
+            improvements over time, or finding an innovative way to remove
+            a long-standing barrier.
+          </p>
+
+          <p>
+            The Access Awards celebrate that progress and make it visible.
+            By sharing practical examples of accessibility in action, the
+            awards aim to show what is possible and encourage more
+            organisations to act.
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h3>Our story</h3>
+
+          <p>
+            The Access Awards build on the People’s Choice Awards, established
+            and run by Access Matters Aotearoa for several years to recognise
+            organisations making a difference to accessibility in New Zealand.
+          </p>
+
+          <p>
+            The People’s Choice Awards continued online during COVID, before
+            taking a pause as priorities changed.
+          </p>
+
+          <p>
+            Now the awards are returning with a new name, new partners and a
+            broader focus. Access Matters Aotearoa, Access Advisors and
+            Disability Connect are working together to build on that history
+            and create the Access Awards Aotearoa.
+          </p>
+
+          <p>
+            While the awards have evolved, the purpose remains firmly connected
+            to where they began: recognising practical action that removes
+            barriers and makes a meaningful difference in disabled people’s
+            everyday lives.
+          </p>
+        </div>
+
       </div>
+    </section>
+
+    <section id="categories">
+      <div class="container">
+
+        <h2>Award categories</h2>
+
+        <p>
+          The Access Awards celebrate organisations, projects and initiatives
+          making everyday life more accessible for disabled people across
+          Aotearoa New Zealand.
+        </p>
+
+        <p>Nominations will be invited across six award categories:</p>
+
+        <div class="three-column">
+
+          <div>
+            <h3>Digital and technology</h3>
+            <p>
+              Recognising accessible digital products, services and technology
+              that improve access and participation.
+            </p>
+          </div>
+
+          <div>
+            <h3>Housing</h3>
+            <p>
+              Recognising accessible housing, accommodation and developments
+              that support disabled people to live well.
+            </p>
+          </div>
+
+          <div>
+            <h3>Banking and finance</h3>
+            <p>
+              Recognising accessible financial products and services that enable
+              disabled people to manage their money independently.
+            </p>
+          </div>
+
+          <div>
+            <h3>Retail</h3>
+            <p>
+              Recognising accessible shopping experiences, whether online,
+              in person or across both.
+            </p>
+          </div>
+
+          <div>
+            <h3>Utilities</h3>
+            <p>
+              Recognising accessible essential services, including power, water,
+              telecommunications and other services people rely on.
+            </p>
+          </div>
+
+          <div>
+            <h3>Initiative of the Year: People’s Choice</h3>
+            <p>
+              Recognising an outstanding accessibility initiative selected
+              through a public vote.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="questions" id="nominations">
+      <div class="container judging-layout">
+
+        <div class="judging-content">
+
+          <h2>Nominations</h2>
+
+          <p>
+            Nominations for the 2027 Access Awards will open on 18 January
+            2027. You will have until 31 March to tell us about the people,
+            organisations, projects and initiatives making a difference to
+            accessibility in Aotearoa New Zealand.
+          </p>
+
+          <div class="judging-item">
+            <h3>Making a nomination</h3>
+
+            <p>
+              We want the nomination process itself to be accessible.
+              Nominations will be accepted in different formats, including
+              written documents, video and New Zealand Sign Language.
+            </p>
+
+            <p>
+              Full nomination information and guidance will be available
+              when nominations open.
+            </p>
+          </div>
+
+          <div class="judging-item">
+            <h3>Key dates</h3>
+
+            <ul>
+              <li>18 January 2027: nominations open</li>
+              <li>31 March 2027: nominations close</li>
+              <li>April 2027: judging begins</li>
+              <li>27 April 2027: finalists announced</li>
+              <li>20 May 2027, to be confirmed: Access Expo and Awards Ceremony</li>
+            </ul>
+          </div>
+
+          <div class="judging-item">
+            <h3>Judging criteria</h3>
+
+            <p>
+              Nominations will be considered by a judging panel that includes
+              disabled people, bringing lived experience into the judging process.
+            </p>
+
+            <p>The judges will consider:</p>
+
+            <ul>
+              <li>
+                <strong>Impact:</strong>
+                the difference the work has made for disabled people, including
+                its reach, outcomes and evidence of impact.
+              </li>
+
+              <li>
+                <strong>Accessibility:</strong>
+                how effectively barriers have been identified and removed.
+                For digital projects, this includes accessibility against
+                WCAG 2.2.
+              </li>
+
+              <li>
+                <strong>Involvement of disabled people:</strong>
+                how disabled people have been involved in shaping, developing
+                or evaluating the work.
+              </li>
+
+              <li>
+                <strong>Awareness:</strong>
+                how the work has helped build understanding of accessibility
+                and disabled people’s experiences.
+              </li>
+
+              <li>
+                <strong>Innovation:</strong>
+                whether the work takes a new or particularly effective
+                approach to improving accessibility.
+              </li>
+            </ul>
+          </div>
+
+          <div class="judging-item">
+            <h3>Judges</h3>
+
+            <p>
+              Information about the judging panel will be published in the
+              new year. The panel will bring together disabled people’s lived
+              experience, accessibility expertise, business knowledge and
+              some personality.
+            </p>
+          </div>
+
+        </div>
+
+        <img
+          src="Summit - 5.jpeg"
+          alt="Accessibility event with a speaker, participants and a New Zealand Sign Language interpreter"
+          class="judging-image"
+        >
+
+      </div>
+    </section>
+
+    <section id="event">
+      <div class="container event-layout">
+
+        <div class="event-content">
+
+          <h2>Access Awards 2027</h2>
+
+          <p>
+            The Access Awards will bring together disabled people, businesses,
+            community organisations, government and accessibility leaders to
+            celebrate practical progress towards a more accessible Aotearoa
+            New Zealand.
+          </p>
+
+          <div class="event-item">
+            <h3>Awards ceremony</h3>
+
+            <p>
+              20 May 2027, to be confirmed<br>
+              During the week of Global Accessibility Awareness Day<br>
+              Arrivals from 5.30pm, awards ceremony from 6pm to 7pm<br>
+              Grand Hall, Parliament House, Wellington
+            </p>
+
+            <p>
+              The exact date will be confirmed once the timing of the 2026
+              General Election allows the parliamentary calendar to be finalised.
+            </p>
+
+            <p>
+              Further details, including the Master of Ceremonies and award
+              presenters, will be announced in the new year.
+            </p>
+          </div>
+
+          <div class="event-item">
+            <h3>Accessibility expo</h3>
+
+            <p>
+              An accessibility expo will showcase organisations, products,
+              services and initiatives helping make everyday life more accessible.
+            </p>
+
+            <p>
+              10am to 3pm<br>
+              Grand Hall, Parliament House, Wellington
+            </p>
+
+            <p>
+              Exhibitor information, including how to express interest in
+              taking part, will be published in the new year.
+            </p>
+          </div>
+
+          <div class="event-item">
+            <h3>Awards and trophies</h3>
+
+            <p>
+              More information about the Access Awards trophies and their
+              presentation will be published in the new year.
+            </p>
+          </div>
+
+        </div>
+
+        <img
+          src="Presentation.jpg"
+          alt="Speaker presenting at an accessibility event at Parliament"
+          class="event-image"
+        >
+
+      </div>
+    </section>
+
+    <section id="partners" class="light">
+      <div class="container">
+
+        <h2>Our partners</h2>
+
+        <div class="partners-layout">
+
+          <div>
+            <p class="partners-intro">
+              Accessibility is not something any one organisation can achieve
+              alone. Removing barriers in workplaces, services, technology and
+              communities takes practical expertise, a strong public voice and
+              the leadership and lived experience of disabled people.
+            </p>
+
+            <p class="partners-intro">
+              The Access Awards are organised by three partners who share one
+              goal: to recognise accessibility leadership and encourage more
+              organisations to act.
+            </p>
+          </div>
+
+          <img
+            src="Screenshot of the organisers.jpg"
+            alt="Access Awards organisers meeting online"
+            class="partners-image"
+          >
+
+        </div>
+
+        <div class="partners-grid">
+
+          <div class="partner">
+            <h3>Access Advisors</h3>
+
+            <p>
+              A specialist accessibility consultancy bringing practical
+              expertise in accessible design, digital accessibility, research
+              and advisory services. Access Advisors brings a business
+              perspective and experience helping organisations put
+              accessibility into practice.
+            </p>
+
+            <a href="https://accessadvisors.nz/">
+              <img
+                src="Access-Advisors-tagline-stacked-darkgreycolour.jpg"
+                alt="Access Advisors"
+              >
+            </a>
+          </div>
+
+          <div class="partner">
+            <h3>Access Matters Aotearoa</h3>
+
+            <p>
+              A charitable trust advancing accessibility through advocacy,
+              policy development, public engagement and systemic change.
+              Access Matters Aotearoa brings a strong public voice and
+              charitable purpose to the awards.
+            </p>
+
+            <a href="https://accessmatters.org.nz/">
+              <img
+                src="AMA-Wide-White_BG.png"
+                alt="Access Matters Aotearoa"
+              >
+            </a>
+          </div>
+
+          <div class="partner">
+            <h3>Disability Connect</h3>
+
+            <p>
+              A disability information and advisory service supporting disabled
+              people and their families. Disability Connect brings strong
+              connections with disabled people and communities, helping ensure
+              participation and co-design shape the awards.
+            </p>
+
+            <a href="https://disabilityconnect.org.nz/">
+              <img
+                src="logo-disabilityconnect.svg"
+                alt="Disability Connect"
+              >
+            </a>
+          </div>
+
+        </div>
+
+        <p class="partners-closing">
+          Together, we bring practical expertise, charitable purpose and
+          disabled people’s leadership to a shared goal: an Aotearoa New Zealand
+          where accessibility is an expected part of everyday life.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Access Awards</p>
     </div>
-  </div>
-</section>
-  
-  <section class="questions" id="nominations">
-  <div class="container judging-layout">
-
-    <div class="judging-content">
-
-      <h2>Nominations</h2>
-
-      <p>
-      Nominations for the 2027 Access Awards will open in 18 January 2027.
-      You will have until the end of March to tell us about the people,
-      organisations, projects and initiatives making a difference to
-      accessibility in Aotearoa New Zealand.
-    </p>
-
-    <h3>Making a nomination</h3>
-
-    <p>
-      We want the nomination process itself to be accessible.
-      Nominations will be accepted in different formats, including
-      written documents, video and New Zealand Sign Language.
-    </p>
-    
-    <p>
-      Full nomination information and guidance will be available
-      when nominations open in January 2027.
-    </p>
-      <h3>Key dates</h3>
-
-    <ul>
-      <li>18 January 2027 – nominations open</li>
-      <li>31 March 2027 – nominations close</li>
-      <li>April 2027 – judging begins</li>
-      <li>27 April 2027 – finalists announced</li>
-      <li>20 May 2027 (TBC) – Access Expo and Awards Ceremony</li>
-    </ul>
-
-    <p>
-      More information about how to nominate, including accessible
-      nomination options, will be available when nominations open.
-    </p>
-
-      <div class="judging-item">
-        <h3>Judging criteria</h3>
-
-      <p>
-        Nominations will be considered by a judging panel that includes 
-        disabled people, bringing lived experience into the judging process.</p>
-
-      <p>The judges will consider:</p>
-
-      <ul>
-        <li>
-          <strong>Impact</strong> – the difference the work has made for 
-          disabled people, including its reach, outcomes and evidence of impact.
-        </li>
-
-        <li>
-          <strong>Accessibility</strong> – how effectively barriers have been 
-          identified and removed. For digital projects, this includes 
-          accessibility against WCAG 2.2.
-        </li>
-
-        <li>
-          <strong>Involvement of disabled people</strong> – how disabled people 
-          have been involved in shaping, developing or evaluating the work.
-        </li>
-
-        <li>
-          <strong>Awareness</strong> – how the work has helped build 
-          understanding of accessibility and disabled people's experiences.
-        </li>
-
-        <li>
-          <strong>Innovation</strong> – whether the work takes a new or 
-          particularly effective approach to improving accessibility.
-        </li>
-      </ul>
-
-        
-      </div>
-
-      <div class="judging-item">
-        <h3>Nomination process</h3>
-
-        <p>
-          We are working on the nomination process and will publish
-          the details early in the new year.
-        </p>
-      </div>
-
-      <div class="judging-item">
-        <h3>Judges</h3>
-
-        <p>
-          Information about the judging panel will also be published
-          in the new year. But we will make sure to include lived-experience, 
-          business knowledge and some personality.
-        </p>
-      </div>
-
-    </div>
-
-    <img src="Summit - 5.jpeg"
-         alt="Accessibility event with a speaker, participants and a New Zealand Sign Language interpreter"
-         class="judging-image">
-
-  </div>
-</section>
-  
-<section id="event">
-  <div class="container event-layout">
-
-    <div class="event-content">
-
-<h2>Access Awards 2027</h2>
-
-<p>
-  The Access Awards will bring together disabled people,
-  businesses, community organisations, government and accessibility
-  leaders to celebrate practical progress towards a more accessible
-  Aotearoa New Zealand.
-</p>
-
-<div class="event-item">
-  <h3>Awards ceremony</h3>
-
-  <p>
-    May 2027, during the week of Global Accessibility Awareness Day<br>
-    Arrivals from 5.30pm, awards ceremony from 6pm to 7pm<br>
-    Grand Hall, Parliament House, Wellington
-  </p>
-
-  <p>
-    The exact date will be confirmed once the timing of the 2026
-    General Election allows the parliamentary calendar to be finalised.
-  </p>
-
-  <p>
-    Further details, including the Master of Ceremonies and
-    award presenters, will be announced in the new year.
-  </p>
-</div>
-
-<div class="event-item">
-  <h3>Accessibility expo</h3>
-
-  <p>
-    An accessibility expo will showcase organisations, products,
-    services and initiatives helping make everyday life more accessible.
-  </p>  
-  <p>
-    10am to 3pm<br>
-    Grand Hall, Parliament House, Wellington
-  </p>
-  <p>
-    Exhibitor information will be published in the new year. But if you are interested then please let us know.
-  </p>
-</div>
-
-<div class="event-item">
-  <h3>Awards and trophies</h3>
-
-  <p>
-    More information about the Access Awards trophies and their
-    presentation will be published in the new year.
-  </p>
-</div>
-
-    </div>
-
-    <img src="Presentation.jpg"
-         alt="Speaker presenting at an accessibility event at Parliament"
-         class="event-image">
-
-  </div>
-</section>
-
- 
-<section id="partners" class="light">
-  <div class="container">
-
-    <h2>Our partners</h2>
-
-   <div class="event-layout">
-
-  <div>
-    <p class="partners-intro">
-      Accessibility is not something any one organisation can achieve alone.
-      Removing barriers in workplaces, services, technology and communities
-      takes practical expertise, a strong public voice and the leadership and
-      lived experience of disabled people.
-    </p>
-
-    <p class="partners-intro">
-      The Access Awards are organised by three partners who share one goal:
-      to recognise accessibility leadership and encourage more organisations
-      to act.
-    </p>
-  </div>
-
-  <img src="Screenshot of the organisers.jpg"
-       alt="Access Awards organisers meeting online"
-       class="event-image">
-
-</div>
-    <div class="partners-grid">
-
-      <div class="partner">
-              <h3>Access Advisors</h3>
-
-        <p>
-          A specialist accessibility consultancy bringing practical expertise
-          in accessible design, digital accessibility, research and advisory
-          services. Access Advisors brings a business perspective and experience
-          helping organisations put accessibility into practice.
-        </p>  
-        
-        <a href="https://accessadvisors.nz/">
-          <img src="Access-Advisors-tagline-stacked-darkgreycolour.jpg"
-               alt="Access Advisors">
-        </a>
-
-      </div>
-
-      <div class="partner">
-        <h3>Access Matters Aotearoa</h3>
-
-       <p>
-          A charitable trust advancing accessibility through advocacy, policy
-          development, public engagement and systemic change. Access Matters
-          Aotearoa brings a strong public voice and charitable purpose to the
-          Awards.
-        </p> 
-        
-        <a href="https://accessmatters.org.nz/">
-          <img src="AMA-Wide-White_BG.png"
-               alt="Access Matters Aotearoa">
-        </a>
-        
-      </div>
-
-      <div class="partner">
-        <h3>Disability Connect</h3>
-          <p>A disability information and advisory service supporting disabled
-          people and their families. Disability Connect brings strong connections
-          with disabled people and communities, helping ensure participation
-          and co-design shape the Awards.</p>
-        <a href="https://disabilityconnect.org.nz/">
-          <img src="logo-disabilityconnect.svg"
-               alt="Disability Connect"></a>
-         </div>
-
-    </div>
-
-    <p class="partners-closing">
-      Together, we bring practical expertise, charitable purpose and disabled
-      people's leadership to a shared goal: an Aotearoa New Zealand where
-      accessibility is an expected part of everyday life.
-    </p>
-
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="container">
-    <p>&copy; 2026 Access Awards</p>
-  </div>
-</footer>
+  </footer>
 
 </body>
 </html>
